@@ -10,4 +10,4 @@ services:
 
 networks:
   airflow-assignment_e0125a_airflow :
-    external: true   # tell Compose to use the existing network
+    external: true  
