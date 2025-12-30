@@ -1,0 +1,13 @@
+
+services:
+  mongo:
+    image: mongo:6
+    ports:
+      - "27017:27017"
+    networks:
+      - airflow-assignment_e0125a_airflow   # <-- use the default network Astronomer creates
+
+
+networks:
+  airflow-assignment_e0125a_airflow :
+    external: true  

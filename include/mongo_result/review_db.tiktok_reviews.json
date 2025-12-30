@@ -1,0 +1,22 @@
+[{
+  "_id": "Good",
+  "fieldN": 11535
+},
+{
+  "_id": "Nice",
+  "fieldN": 9339
+},
+{
+  "_id": {
+    "$numberDouble": "NaN"
+  },
+  "fieldN": 7300
+},
+{
+  "_id": "Nice app",
+  "fieldN": 4753
+},
+{
+  "_id": "Good app",
+  "fieldN": 3556
+}]
